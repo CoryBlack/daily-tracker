@@ -211,6 +211,11 @@ body.drag-active { user-select: none; -webkit-user-select: none; cursor: grabbin
 .stepper button { width: 44px; height: 44px; border-radius: 50%; border: 1px solid var(--line); background: var(--card); font-size: 22px; line-height: 1; }
 .stepper output { font-size: 20px; font-weight: 650; min-width: 64px; text-align: center; font-variant-numeric: tabular-nums; }
 
+.notify-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.notify-row label { margin: 0; }
+.notify-row select { font-size: 16px; padding: 8px 10px; border: 1px solid var(--line); border-radius: 10px; background: var(--card); }
+.card.pad .btn + .hint, .card.pad .hint + .field { margin-top: 10px; }
+
 /* ---------- Search ---------- */
 .search-box { display: flex; align-items: center; gap: 8px; background: var(--card); border-radius: 12px; padding: 0 12px; margin-bottom: 16px; border: 1px solid var(--line); }
 .search-box svg { color: var(--dim); width: 19px; height: 19px; }

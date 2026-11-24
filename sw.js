@@ -1,7 +1,7 @@
 // Bump this on every deploy that touches a cached file — changing this string changes
 // the byte content of sw.js itself, which is what makes the browser notice there's a
 // new service worker to install (comparing cached shell contents alone doesn't).
-const CACHE = 'daily-shell-v3';
+const CACHE = 'daily-shell-v4';
 const SHELL = [
   './',
   './index.html',
@@ -9,6 +9,7 @@ const SHELL = [
   './js/dates.js',
   './js/model.js',
   './js/sync.js',
+  './js/notify.js',
   './js/app.js',
   './manifest.webmanifest',
   './icons/icon-192.png',
@@ -46,4 +47,26 @@ self.addEventListener('fetch', event => {
       })
       .catch(() => caches.match(event.request, { ignoreSearch: true }))
   );
+});
+
+// ---------- Push notifications (morning summary) ----------
+// iOS requires every push to show a notification, so always show one.
+self.addEventListener('push', event => {
+  let msg = {};
+  try { msg = event.data ? event.data.json() : {}; } catch (e) { msg = { body: event.data ? event.data.text() : '' }; }
+  event.waitUntil(self.registration.showNotification(msg.title || 'Daily', {
+    body: msg.body || 'Open Daily to see today’s tasks.',
+    tag: msg.tag || 'daily-summary',
+    icon: 'icons/icon-192.png',
+    badge: 'icons/icon-192.png'
+  }));
+});
+
+// Tapping the notification opens (or focuses) the app.
+self.addEventListener('notificationclick', event => {
+  event.notification.close();
+  event.waitUntil(self.clients.matchAll({ type: 'window', includeUncontrolled: true }).then(list => {
+    for (const c of list) if ('focus' in c) return c.focus();
+    return self.clients.openWindow('./');
+  }));
 });

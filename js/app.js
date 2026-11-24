@@ -432,6 +432,7 @@ function renderSettings() {
   const counts = COLLECTIONS.map(c => `${live(data[c]).length} ${c.replace(/([A-Z])/g, ' $1').toLowerCase()}`).join(', ');
   document.getElementById('dataStats').textContent =
     `${counts}. Schema v${SCHEMA_VERSION}.${last ? ` Last synced ${new Date(last).toLocaleString()}.` : ''}`;
+  renderNotifySettings();
   document.getElementById('removeSampleBtn').hidden = !COLLECTIONS.some(c => data[c].some(r => r.sample && !r.deletedAt));
 }
 
