@@ -1,1 +1,4 @@
 .DS_Store
+
+# Alexa skill secrets (live only in the Alexa console)
+alexa/lambda/config.js

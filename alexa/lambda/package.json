@@ -1,0 +1,9 @@
+{
+  "name": "daily-alexa-skill",
+  "version": "1.0.0",
+  "description": "Adds tasks to the Daily app's data.json by voice",
+  "main": "index.js",
+  "license": "UNLICENSED",
+  "private": true,
+  "dependencies": {}
+}

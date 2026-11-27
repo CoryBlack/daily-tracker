@@ -1,0 +1,355 @@
+{
+  "interactionModel": {
+    "languageModel": {
+      "invocationName": "brain dump",
+      "intents": [
+        {
+          "name": "AddTaskIntent",
+          "slots": [
+            {
+              "name": "task",
+              "type": "AMAZON.SearchQuery"
+            }
+          ],
+          "samples": [
+            "add {task}",
+            "to add {task}",
+            "add a task {task}",
+            "add a task to {task}",
+            "new task {task}",
+            "create a task {task}",
+            "put {task} on my list",
+            "put {task} on the list",
+            "remind me to {task}",
+            "I need to {task}",
+            "I have to {task}",
+            "write down {task}",
+            "note {task}"
+          ]
+        },
+        {
+          "name": "QuickTaskIntent",
+          "slots": [
+            {
+              "name": "text",
+              "type": "TaskText"
+            }
+          ],
+          "samples": [
+            "{text}"
+          ]
+        },
+        {
+          "name": "AMAZON.HelpIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.CancelIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.StopIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.NavigateHomeIntent",
+          "samples": []
+        },
+        {
+          "name": "AMAZON.FallbackIntent",
+          "samples": []
+        }
+      ],
+      "types": [
+        {
+          "name": "TaskText",
+          "values": [
+            {
+              "name": {
+                "value": "buy milk"
+              }
+            },
+            {
+              "name": {
+                "value": "buy milk on tuesday"
+              }
+            },
+            {
+              "name": {
+                "value": "call mom"
+              }
+            },
+            {
+              "name": {
+                "value": "call the dentist on friday"
+              }
+            },
+            {
+              "name": {
+                "value": "pick up dry cleaning tomorrow"
+              }
+            },
+            {
+              "name": {
+                "value": "pay rent"
+              }
+            },
+            {
+              "name": {
+                "value": "pay the electric bill by the fifteenth"
+              }
+            },
+            {
+              "name": {
+                "value": "email sam about the show"
+              }
+            },
+            {
+              "name": {
+                "value": "text jamie back"
+              }
+            },
+            {
+              "name": {
+                "value": "schedule a haircut"
+              }
+            },
+            {
+              "name": {
+                "value": "book flights for december"
+              }
+            },
+            {
+              "name": {
+                "value": "return library books"
+              }
+            },
+            {
+              "name": {
+                "value": "water the plants"
+              }
+            },
+            {
+              "name": {
+                "value": "take out the trash tonight"
+              }
+            },
+            {
+              "name": {
+                "value": "clean the garage this weekend"
+              }
+            },
+            {
+              "name": {
+                "value": "apply to circuses"
+              }
+            },
+            {
+              "name": {
+                "value": "check in on circus applications"
+              }
+            },
+            {
+              "name": {
+                "value": "develop new pottery animal designs"
+              }
+            },
+            {
+              "name": {
+                "value": "update the etsy store"
+              }
+            },
+            {
+              "name": {
+                "value": "sell storage unit items on marketplace"
+              }
+            },
+            {
+              "name": {
+                "value": "cancel united credit card"
+              }
+            },
+            {
+              "name": {
+                "value": "renew passport in two weeks"
+              }
+            },
+            {
+              "name": {
+                "value": "order more clay"
+              }
+            },
+            {
+              "name": {
+                "value": "practice juggling"
+              }
+            },
+            {
+              "name": {
+                "value": "stretch"
+              }
+            },
+            {
+              "name": {
+                "value": "go to the gym"
+              }
+            },
+            {
+              "name": {
+                "value": "meal prep on sunday"
+              }
+            },
+            {
+              "name": {
+                "value": "send invoice to the client"
+              }
+            },
+            {
+              "name": {
+                "value": "print boarding pass"
+              }
+            },
+            {
+              "name": {
+                "value": "fix the bike tire"
+              }
+            },
+            {
+              "name": {
+                "value": "look up dance classes"
+              }
+            },
+            {
+              "name": {
+                "value": "reply to the venue"
+              }
+            },
+            {
+              "name": {
+                "value": "buy a birthday gift for dad next week"
+              }
+            },
+            {
+              "name": {
+                "value": "make a dentist appointment"
+              }
+            },
+            {
+              "name": {
+                "value": "wash the car"
+              }
+            },
+            {
+              "name": {
+                "value": "vacuum"
+              }
+            },
+            {
+              "name": {
+                "value": "do laundry"
+              }
+            },
+            {
+              "name": {
+                "value": "finish the video edit by thursday"
+              }
+            },
+            {
+              "name": {
+                "value": "post photos to instagram"
+              }
+            },
+            {
+              "name": {
+                "value": "back up my laptop"
+              }
+            },
+            {
+              "name": {
+                "value": "research costume fabric"
+              }
+            },
+            {
+              "name": {
+                "value": "call the shoe factory"
+              }
+            },
+            {
+              "name": {
+                "value": "get groceries"
+              }
+            },
+            {
+              "name": {
+                "value": "refill prescription"
+              }
+            },
+            {
+              "name": {
+                "value": "pick up package"
+              }
+            },
+            {
+              "name": {
+                "value": "mail the letter on monday"
+              }
+            },
+            {
+              "name": {
+                "value": "change the air filter"
+              }
+            },
+            {
+              "name": {
+                "value": "get an oil change"
+              }
+            },
+            {
+              "name": {
+                "value": "plan the trip"
+              }
+            },
+            {
+              "name": {
+                "value": "write thank you notes"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    "dialog": {
+      "intents": [
+        {
+          "name": "AddTaskIntent",
+          "delegationStrategy": "SKILL_RESPONSE",
+          "confirmationRequired": false,
+          "prompts": {},
+          "slots": [
+            {
+              "name": "task",
+              "type": "AMAZON.SearchQuery",
+              "elicitationRequired": true,
+              "confirmationRequired": false,
+              "prompts": {
+                "elicitation": "Elicit.Slot.AddTaskIntent.task"
+              }
+            }
+          ]
+        }
+      ],
+      "delegationStrategy": "SKILL_RESPONSE"
+    },
+    "prompts": [
+      {
+        "id": "Elicit.Slot.AddTaskIntent.task",
+        "variations": [
+          {
+            "type": "PlainText",
+            "value": "What should I add?"
+          }
+        ]
+      }
+    ]
+  }
+}
